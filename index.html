@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Form</title>
+    <style type="text/css">
+        .row{ width:300px; height:30px; padding-left:12px; padding-top:5px; }
+        .ld{ float:left; width:150px; height:100%; }
+        .rd{ float:right; width:100px; height:100%; }
+        .ft{ width:400px; background-color:#C9F; border-color:#00F; border-style:ridge; border-radius:0px 15px 0px 15px; }
+        .dl{ float:right; width:350px; height:35px; text-align: right; }
+    </style>
+</head>
+<body>
+    <form class="ft" name="frmStud" action="Stu.php" method="post">
+        <div class="row">
+            <div class="ld">Student ID</div>
+            <div class="rd"><input type="number" name="numStID" placeholder="Student ID" value="" /></div>
+        </div>
+        <div class="row">
+            <div class="ld">Student Name</div>
+            <div class="rd"><input type="text" name="txtStName" placeholder="Student Name" value="" /></div>
+        </div>
+        <div class="row">
+            <div class="ld">Student Address</div>
+            <div class="rd"><input type="text" name="txtStAdd" placeholder="Address" value="" /></div>
+        </div>
+        <div class="row">
+            <div class="ld">Date of Birth</div>
+            <div class="rd"><input type="date" name="datDOB" placeholder="Date of Birth" value="" /></div>
+        </div>
+        <div class="row">
+            <div class="ld">Gender</div>
+            <div class="rd"><input type="text" name="txtGen" placeholder="Gender" value="" /></div>
+        </div>
+        <div class="row">
+            <div class="ld">Telephone No</div>
+            <div class="rd"><input type="number" name="numTelNo" placeholder="Telephone No" value="" /></div>
+        </div>
+        <div class="row">
+            <div class="ld"><input type="submit" name="btnFind" value="Search Record" /></div>
+            <div class="rd"><input type="submit" name="btnNew" value="Insert Record" /></div>
+        </div>
+        <div class="row">
+            <div class="ld"><input type="submit" name="btnSave" value="Update Record" /></div>
+            <div class="rd"><input type="submit" name="btnDelete" value="Delete Record" /></div>
+        </div>
+        <div class="row">
+            <div class="ld"><input type="button" name="btnClear" value="Clear Record" onClick="cle()" /></div>
+        </div>
+    </form>
+</body>
+</html>
